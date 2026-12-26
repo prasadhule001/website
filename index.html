@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumière Nails — Handcrafted Press-On Nail Art</title>
+<meta name="description" content="Luxury handcrafted press-on nail art. Shop signature sets, custom designs and book your appointment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demo-bar">✦ Demo preview — designs, prices and details are sample content ✦</div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="logo">Lumière<span>nails</span></a>
+  <nav class="links" id="links">
+    <a href="#shop">Shop</a>
+    <a href="#styles">Styles</a>
+    <a href="#story">Our Story</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn" id="cartBtn" aria-label="Open cart">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <b id="cartCount">0</b>
+    </button>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Handcrafted · Reusable · Salon-quality</p>
+    <h1>Wear your <em>art</em> on your fingertips.</h1>
+    <p class="lead">Luxury press-on nail sets, hand-painted one at a time. Salon-perfect in 60 seconds — no appointment, no damage.</p>
+    <div class="cta">
+      <a href="#shop" class="btn">Shop the collection</a>
+      <a href="#contact" class="btn ghost">Book custom design</a>
+    </div>
+    <ul class="trust">
+      <li><b>4.9★</b> 2,400+ reviews</li>
+      <li><b>Free</b> shipping over $60</li>
+      <li><b>2 weeks</b> wear, reusable</li>
+    </ul>
+  </div>
+  <div class="hero-art" id="heroArt"></div>
+</section>
+
+<div class="marquee"><div class="track">
+  <span>French Tips</span><span>Chrome</span><span>Glitter</span><span>Floral</span><span>Marble</span><span>3D Gems</span><span>Ombré</span><span>Celestial</span>
+  <span>French Tips</span><span>Chrome</span><span>Glitter</span><span>Floral</span><span>Marble</span><span>3D Gems</span><span>Ombré</span><span>Celestial</span>
+</div></div>
+
+<!-- STYLES -->
+<section class="section" id="styles">
+  <div class="head center"><p class="eyebrow">Shop by mood</p><h2>Find your <em>signature</em> style</h2></div>
+  <div class="style-grid" id="styleGrid"></div>
+</section>
+
+<!-- SHOP -->
+<section class="section tint" id="shop">
+  <div class="head center"><p class="eyebrow">The collection</p><h2>Bestselling <em>nail sets</em></h2></div>
+  <div class="toolbar">
+    <div class="chips" id="chips"></div>
+    <div class="tools">
+      <input type="search" id="search" placeholder="Search designs…">
+      <select id="sort">
+        <option value="feat">Featured</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+        <option value="rate">Top rated</option>
+      </select>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No designs found. Try another style or search.</p>
+</section>
+
+<!-- STORY -->
+<section class="section story" id="story">
+  <div class="story-art" id="storyArt"></div>
+  <div class="story-text">
+    <p class="eyebrow">Our story</p>
+    <h2>Small studio. <em>Big</em> detail.</h2>
+    <p>Every Lumière set starts as a sketch and ends as a tiny painting. We hand-paint, cure and finish each nail in our studio, using gel formulas that are kind to your natural nails.</p>
+    <p>Whether it's a wedding, a festival or a Tuesday, we make nails that feel like jewellery.</p>
+    <div class="steps">
+      <div><span>01</span><h4>Choose</h4><p>Pick a set and your size kit.</p></div>
+      <div><span>02</span><h4>Crafted</h4><p>Hand-painted &amp; cured for you.</p></div>
+      <div><span>03</span><h4>Press &amp; go</h4><p>Apply in a minute. Lasts 2 weeks.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section tint" id="reviews">
+  <div class="head center"><p class="eyebrow">Loved by thousands</p><h2>Kind <em>words</em></h2></div>
+  <div class="reviews">
+    <blockquote><div class="stars">★★★★★</div>“Honestly better than my salon set, and it took me five minutes. The chrome finish is unreal.”<cite>— Aanya R.</cite></blockquote>
+    <blockquote><div class="stars">★★★★★</div>“Wore the Rose Petal set for my wedding. Everyone asked where I got them. Zero chips.”<cite>— Meera K.</cite></blockquote>
+    <blockquote><div class="stars">★★★★★</div>“The fit is perfect and the packaging feels so luxe. Already ordered three more sets.”<cite>— Sophie L.</cite></blockquote>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="contact-info">
+    <p class="eyebrow">Get in touch</p>
+    <h2>Custom design? <em>Let's talk.</em></h2>
+    <p>Tell us your vision — colours, occasion, inspiration — and we'll quote your bespoke set within 24 hours.</p>
+    <ul>
+      <li><b>Studio</b> 12 Rose Lane, Your City</li>
+      <li><b>Phone</b> <a href="tel:+910000000000">+91 00000 00000</a></li>
+      <li><b>Email</b> <a href="mailto:hello@lumierenails.demo">hello@lumierenails.demo</a></li>
+      <li><b>Hours</b> Mon–Sat, 10am – 7pm</li>
+    </ul>
+    <div class="socials">
+      <a href="#" class="btn ghost sm">Instagram</a>
+      <a href="https://wa.me/910000000000" target="_blank" rel="noopener" class="btn sm">WhatsApp us</a>
+    </div>
+  </div>
+  <form class="form" id="form">
+    <label>Name<input required name="name" placeholder="Your name"></label>
+    <label>Email<input required type="email" name="email" placeholder="you@email.com"></label>
+    <label>Occasion
+      <select name="occ"><option>Everyday</option><option>Wedding / Bridal</option><option>Party</option><option>Gift</option><option>Other</option></select>
+    </label>
+    <label>Your idea<textarea rows="4" name="msg" placeholder="Describe colours, shapes, inspiration…"></textarea></label>
+    <button class="btn" type="submit">Send enquiry</button>
+  </form>
+</section>
+</main>
+
+<footer class="footer">
+  <a href="#top" class="logo">Lumière<span>nails</span></a>
+  <p>© 2026 Lumière Nails — demo website for presentation purposes.</p>
+</footer>
+
+<!-- PRODUCT MODAL -->
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" hidden>
+  <button class="close" id="modalClose" aria-label="Close">×</button>
+  <div class="modal-art" id="mArt"></div>
+  <div class="modal-info">
+    <p class="eyebrow" id="mStyle"></p>
+    <h3 id="mName"></h3>
+    <div class="price-row"><b id="mPrice"></b><span id="mRate"></span></div>
+    <p id="mDesc" class="desc"></p>
+    <div class="opt"><span>Length</span><div class="pills" id="mLen"></div></div>
+    <div class="opt"><span>Size kit</span><div class="pills" id="mSize"></div></div>
+    <button class="btn full" id="mAdd">Add to cart</button>
+    <p class="fine">Includes 24 nails, glue, adhesive tabs, file &amp; prep pad.</p>
+  </div>
+</div>
+
+<!-- CART -->
+<aside class="drawer" id="drawer" aria-label="Cart">
+  <div class="drawer-head"><h3>Your cart</h3><button class="close" id="drawerClose" aria-label="Close">×</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="total"><span>Total</span><b id="cartTotal">$0</b></div>
+    <button class="btn full" id="checkout">Checkout (demo)</button>
+    <p class="fine">Free shipping on orders over $60.</p>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
