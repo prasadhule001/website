@@ -38,7 +38,7 @@ const REVIEWS = [
   { q:"“The packaging feels like opening jewellery. The fit is perfect and the detailing is unreal up close.”", by:"Sana A. — Bengaluru" },
   { q:"“The studio experience is so calm and luxurious. My go-to for every occasion now.”", by:"Ishita P. — Delhi" }
 ];
-const GALLERY = ["ruby-gel","jewel-accent","pastel-glitter","sakura-blush","golden-stiletto","sweetheart"];
+const GALLERY = ["ruby-gel","jewel-accent","artist-at-work","sakura-blush","golden-stiletto","sweetheart"];
 const TICKER = ["French Tips","Chrome","Glitter","Floral","Marble","3D Gems","Ombré","Bridal","Nail Art"];
 const FREE_SHIP = 2999;
 
@@ -67,8 +67,8 @@ $("#tickerTrack").innerHTML = tickerHTML + tickerHTML;
 $("#stylesRow").innerHTML = STYLE_CARDS.map(c => {
   const n = PRODUCTS.filter(p => p.style === c.style).length;
   return `<a class="style-card reveal" data-style="${c.style}" href="#shop">
-    <figure><img src="${src(c.img)}" alt="${label(c.style)} nails" loading="lazy"></figure>
-    <h4>${label(c.style)}</h4><small>${String(n).padStart(2, "0")} designs</small></a>`;
+    <figure><img src="${src(c.img)}" alt="${label(c.style)} nails" loading="lazy">
+      <span class="style-cap glass"><h4>${label(c.style)}</h4><small>${String(n).padStart(2, "0")} designs</small></span></figure></a>`;
 }).join("");
 $("#stylesRow").addEventListener("click", e => { const c = e.target.closest(".style-card"); if (c) setFilter(c.dataset.style); });
 
