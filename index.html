@@ -2,175 +2,299 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lumière Nails — Handcrafted Press-On Nail Art</title>
-<meta name="description" content="Luxury handcrafted press-on nail art. Shop signature sets, custom designs and book your appointment.">
+<meta name="description" content="Luxury hand-painted press-on nails and salon nail art. Shop signature sets, explore services and book bespoke bridal nails.">
+<meta name="theme-color" content="#f8f4ef">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<div class="demo-bar">✦ Demo preview — designs, prices and details are sample content ✦</div>
+<div class="announce">
+  <p>Complimentary shipping across India on orders above ₹2,999 <span class="sep">·</span> <span class="hide-sm">Bridal bookings now open for 2027</span></p>
+</div>
 
-<header class="nav" id="nav">
-  <a href="#top" class="logo">Lumière<span>nails</span></a>
-  <nav class="links" id="links">
-    <a href="#shop">Shop</a>
-    <a href="#styles">Styles</a>
-    <a href="#story">Our Story</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <div class="nav-actions">
-    <button class="icon-btn" id="cartBtn" aria-label="Open cart">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
-      <b id="cartCount">0</b>
-    </button>
-    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+<header class="header" id="header">
+  <div class="header-inner">
+    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span></button>
+    <nav class="nav-left">
+      <a href="#shop">Shop</a>
+      <a href="#services">Services</a>
+      <a href="#bridal">Bridal</a>
+    </nav>
+    <a href="#top" class="brand" aria-label="Lumière Nails home">
+      <span class="brand-name">Lumière</span>
+      <span class="brand-sub">Nail Atelier</span>
+    </a>
+    <nav class="nav-right">
+      <a href="#story">Our Story</a>
+      <a href="#contact">Contact</a>
+      <button class="icon" id="cartBtn" aria-label="Open bag">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5.5 8h13l-1 12.5h-11z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="count" id="cartCount">0</span>
+      </button>
+    </nav>
   </div>
 </header>
 
+<!-- Mobile menu -->
+<div class="mmenu" id="mmenu">
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#styles">Styles</a>
+    <a href="#services">Services</a>
+    <a href="#bridal">Bridal</a>
+    <a href="#story">Our Story</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <p class="mmenu-foot">Mon – Sat · 10am – 8pm<br><a href="tel:+919800000000">+91 98000 00000</a></p>
+</div>
+
 <main id="top">
+
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-text">
-    <p class="eyebrow">Handcrafted · Reusable · Salon-quality</p>
-    <h1>Wear your <em>art</em> on your fingertips.</h1>
-    <p class="lead">Luxury press-on nail sets, hand-painted one at a time. Salon-perfect in 60 seconds — no appointment, no damage.</p>
-    <div class="cta">
+  <div class="hero-copy">
+    <p class="kicker reveal">Nail Atelier &nbsp;·&nbsp; Est. 2019</p>
+    <h1 class="reveal">The art of the <em>perfect</em> hand.</h1>
+    <p class="hero-lead reveal">Hand-painted press-on sets and salon nail artistry — crafted in small batches, finished like fine jewellery.</p>
+    <div class="hero-cta reveal">
       <a href="#shop" class="btn">Shop the collection</a>
-      <a href="#contact" class="btn ghost">Book custom design</a>
+      <a href="#contact" class="link-arrow">Book an appointment <span>→</span></a>
     </div>
-    <ul class="trust">
-      <li><b>4.9★</b> 2,400+ reviews</li>
-      <li><b>Free</b> shipping over $60</li>
-      <li><b>2 weeks</b> wear, reusable</li>
-    </ul>
+    <dl class="hero-stats reveal">
+      <div><dt>4.9</dt><dd>Average rating</dd></div>
+      <div><dt>12k+</dt><dd>Happy hands</dd></div>
+      <div><dt>3–4</dt><dd>Wears per set</dd></div>
+    </dl>
   </div>
-  <div class="hero-art" id="heroArt"></div>
+  <div class="hero-visual">
+    <figure class="hero-main reveal"><img src="images/blush-almond.jpg" alt="Nude almond press-on nails" fetchpriority="high"></figure>
+    <figure class="hero-small reveal"><img src="images/velvet-rose.jpg" alt="Rose almond nails on a dark background"></figure>
+    <svg class="badge" viewBox="0 0 120 120" aria-hidden="true">
+      <defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+      <text><textPath href="#circ" textLength="286" lengthAdjust="spacing">HAND-PAINTED · MADE TO ORDER · EST. 2019 ·</textPath></text>
+    </svg>
+  </div>
 </section>
 
-<div class="marquee"><div class="track">
-  <span>French Tips</span><span>Chrome</span><span>Glitter</span><span>Floral</span><span>Marble</span><span>3D Gems</span><span>Ombré</span><span>Celestial</span>
-  <span>French Tips</span><span>Chrome</span><span>Glitter</span><span>Floral</span><span>Marble</span><span>3D Gems</span><span>Ombré</span><span>Celestial</span>
-</div></div>
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack"></div>
+</div>
 
-<!-- STYLES -->
+<!-- SHOP BY STYLE -->
 <section class="section" id="styles">
-  <div class="head center"><p class="eyebrow">Shop by mood</p><h2>Find your <em>signature</em> style</h2></div>
-  <div class="style-grid" id="styleGrid"></div>
+  <div class="section-head reveal">
+    <div><p class="kicker">Shop by style</p><h2>Find your <em>signature</em></h2></div>
+    <a href="#shop" class="link-arrow">View all designs <span>→</span></a>
+  </div>
+  <div class="styles-row" id="stylesRow"></div>
 </section>
 
-<!-- SHOP -->
-<section class="section tint" id="shop">
-  <div class="head center"><p class="eyebrow">The collection</p><h2>Bestselling <em>nail sets</em></h2></div>
-  <div class="toolbar">
-    <div class="chips" id="chips"></div>
-    <div class="tools">
-      <input type="search" id="search" placeholder="Search designs…">
+<!-- COLLECTION -->
+<section class="section soft" id="shop">
+  <div class="section-head reveal">
+    <div><p class="kicker">The collection</p><h2>Signature <em>sets</em></h2></div>
+    <label class="sort">Sort
       <select id="sort">
         <option value="feat">Featured</option>
-        <option value="low">Price: low to high</option>
-        <option value="high">Price: high to low</option>
-        <option value="rate">Top rated</option>
+        <option value="low">Price, low to high</option>
+        <option value="high">Price, high to low</option>
+        <option value="new">Newest</option>
       </select>
-    </div>
+    </label>
   </div>
+  <div class="tabs reveal" id="tabs" role="tablist"></div>
   <div class="grid" id="grid"></div>
-  <p class="empty" id="empty" hidden>No designs found. Try another style or search.</p>
+</section>
+
+<!-- WHY -->
+<section class="why">
+  <div class="why-item reveal"><svg viewBox="0 0 32 32"><path d="M8 26c4-2 6-8 7-14l3 1c-1 6-3 11-8 14z"/><path d="M15 12l2-7 3 1-2 7"/></svg><h4>Hand-painted</h4><p>Every nail detailed by our artists — never printed.</p></div>
+  <div class="why-item reveal"><svg viewBox="0 0 32 32"><path d="M16 4c5 6 8 10 8 14a8 8 0 0 1-16 0c0-4 3-8 8-14z"/></svg><h4>Non-toxic gel</h4><p>10-free, vegan formulas that are kind to natural nails.</p></div>
+  <div class="why-item reveal"><svg viewBox="0 0 32 32"><path d="M6 16a10 10 0 0 1 17-7l3 3M26 16a10 10 0 0 1-17 7l-3-3"/><path d="M26 6v6h-6M6 26v-6h6"/></svg><h4>Reusable</h4><p>Wear each set 3–4 times with proper care.</p></div>
+  <div class="why-item reveal"><svg viewBox="0 0 32 32"><rect x="5" y="9" width="22" height="16" rx="2"/><path d="M5 14h22M11 9V6h10v3"/></svg><h4>Perfect fit</h4><p>Free sizing kit with your first order.</p></div>
+</section>
+
+<!-- BRIDAL EDITORIAL -->
+<section class="editorial" id="bridal">
+  <figure class="editorial-img reveal"><img src="images/artist-at-work.jpg" alt="Nail artist hand-painting a design" loading="lazy"></figure>
+  <div class="editorial-copy reveal">
+    <p class="kicker light">Bespoke bridal</p>
+    <h2>Made for the most <em>photographed</em> hands of your life.</h2>
+    <p>A private consultation, custom sketches matched to your outfit and jewellery, and a trial set before the big day. For the bride and her entire party.</p>
+    <ul class="ticks">
+      <li>One-to-one design consultation</li>
+      <li>Trial set &amp; complimentary touch-up kit</li>
+      <li>Mehendi, sangeet &amp; wedding-day looks</li>
+    </ul>
+    <a href="#contact" class="btn light">Book a consultation</a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="services">
+    <div class="services-copy">
+      <div class="reveal"><p class="kicker">Studio services</p><h2>The <em>menu</em></h2>
+      <p class="muted">Prefer the salon experience? Visit our studio for gel, extensions and hand-painted art.</p></div>
+      <div class="menu reveal" id="menu"></div>
+      <a href="#contact" class="btn reveal">Reserve your chair</a>
+    </div>
+    <figure class="services-img reveal"><img src="images/salon-rouge.jpg" alt="Red gel manicure in the studio" loading="lazy"></figure>
+  </div>
 </section>
 
 <!-- STORY -->
-<section class="section story" id="story">
-  <div class="story-art" id="storyArt"></div>
-  <div class="story-text">
-    <p class="eyebrow">Our story</p>
-    <h2>Small studio. <em>Big</em> detail.</h2>
-    <p>Every Lumière set starts as a sketch and ends as a tiny painting. We hand-paint, cure and finish each nail in our studio, using gel formulas that are kind to your natural nails.</p>
-    <p>Whether it's a wedding, a festival or a Tuesday, we make nails that feel like jewellery.</p>
+<section class="story" id="story">
+  <figure class="story-img reveal"><img src="images/polish-detail.jpg" alt="Close-up of polish being applied" loading="lazy"></figure>
+  <div class="story-copy reveal">
+    <p class="kicker">Our story</p>
+    <h2>Small studio. <em>Obsessive</em> detail.</h2>
+    <p>Lumière began at a single desk with one brush and a belief: that nails can be wearable art. Today our team of artists still paints every set by hand, cures it in layers, and inspects each nail before it leaves the studio.</p>
     <div class="steps">
-      <div><span>01</span><h4>Choose</h4><p>Pick a set and your size kit.</p></div>
-      <div><span>02</span><h4>Crafted</h4><p>Hand-painted &amp; cured for you.</p></div>
-      <div><span>03</span><h4>Press &amp; go</h4><p>Apply in a minute. Lasts 2 weeks.</p></div>
+      <div><span>i.</span><h4>Choose</h4><p>Pick a set, shape and length.</p></div>
+      <div><span>ii.</span><h4>Crafted</h4><p>Painted &amp; cured in 48 hours.</p></div>
+      <div><span>iii.</span><h4>Press &amp; glow</h4><p>Apply in minutes, wear for weeks.</p></div>
     </div>
   </div>
 </section>
 
 <!-- REVIEWS -->
-<section class="section tint" id="reviews">
-  <div class="head center"><p class="eyebrow">Loved by thousands</p><h2>Kind <em>words</em></h2></div>
-  <div class="reviews">
-    <blockquote><div class="stars">★★★★★</div>“Honestly better than my salon set, and it took me five minutes. The chrome finish is unreal.”<cite>— Aanya R.</cite></blockquote>
-    <blockquote><div class="stars">★★★★★</div>“Wore the Rose Petal set for my wedding. Everyone asked where I got them. Zero chips.”<cite>— Meera K.</cite></blockquote>
-    <blockquote><div class="stars">★★★★★</div>“The fit is perfect and the packaging feels so luxe. Already ordered three more sets.”<cite>— Sophie L.</cite></blockquote>
+<section class="section soft reviews" id="reviews">
+  <p class="kicker center reveal">Kind words</p>
+  <div class="quote-wrap reveal">
+    <div class="stars">★★★★★</div>
+    <blockquote id="quote"></blockquote>
+    <cite id="quoteBy"></cite>
+    <div class="dots" id="dots"></div>
   </div>
 </section>
 
-<!-- CONTACT -->
-<section class="section contact" id="contact">
-  <div class="contact-info">
-    <p class="eyebrow">Get in touch</p>
-    <h2>Custom design? <em>Let's talk.</em></h2>
-    <p>Tell us your vision — colours, occasion, inspiration — and we'll quote your bespoke set within 24 hours.</p>
-    <ul>
-      <li><b>Studio</b> 12 Rose Lane, Your City</li>
-      <li><b>Phone</b> <a href="tel:+910000000000">+91 00000 00000</a></li>
-      <li><b>Email</b> <a href="mailto:hello@lumierenails.demo">hello@lumierenails.demo</a></li>
-      <li><b>Hours</b> Mon–Sat, 10am – 7pm</li>
-    </ul>
-    <div class="socials">
-      <a href="#" class="btn ghost sm">Instagram</a>
-      <a href="https://wa.me/910000000000" target="_blank" rel="noopener" class="btn sm">WhatsApp us</a>
-    </div>
+<!-- GALLERY -->
+<section class="section gallery-sec">
+  <div class="section-head center reveal">
+    <div><p class="kicker">@lumiere.nails</p><h2>As seen on <em>you</em></h2></div>
   </div>
-  <form class="form" id="form">
-    <label>Name<input required name="name" placeholder="Your name"></label>
-    <label>Email<input required type="email" name="email" placeholder="you@email.com"></label>
-    <label>Occasion
-      <select name="occ"><option>Everyday</option><option>Wedding / Bridal</option><option>Party</option><option>Gift</option><option>Other</option></select>
-    </label>
-    <label>Your idea<textarea rows="4" name="msg" placeholder="Describe colours, shapes, inspiration…"></textarea></label>
-    <button class="btn" type="submit">Send enquiry</button>
-  </form>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<!-- CONTACT -->
+<section class="section soft" id="contact">
+  <div class="contact">
+    <div class="contact-copy reveal">
+      <p class="kicker">Visit · Call · Message</p>
+      <h2>Let's create something <em>beautiful</em>.</h2>
+      <p class="muted">Custom set, bridal enquiry or studio appointment — tell us what you have in mind and we'll reply within a few hours.</p>
+      <dl class="info">
+        <div><dt>Studio</dt><dd>2nd Floor, 14 Linking Road,<br>Bandra West, Mumbai 400050</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+919800000000">+91 98000 00000</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:hello@lumierenails.in">hello@lumierenails.in</a></dd></div>
+        <div><dt>Hours</dt><dd>Mon – Sat, 10am – 8pm</dd></div>
+      </dl>
+      <div class="contact-cta">
+        <a href="https://wa.me/919800000000" target="_blank" rel="noopener" class="btn">Chat on WhatsApp</a>
+        <a href="#" class="link-arrow">Instagram <span>→</span></a>
+      </div>
+    </div>
+    <form class="form reveal" id="form">
+      <h3>Book an appointment</h3>
+      <div class="row2">
+        <label><span>Name</span><input name="name" required autocomplete="name"></label>
+        <label><span>Phone</span><input name="phone" type="tel" required autocomplete="tel"></label>
+      </div>
+      <label><span>Service</span>
+        <select name="service" id="serviceSelect"></select>
+      </label>
+      <div class="row2">
+        <label><span>Preferred date</span><input name="date" type="date"></label>
+        <label><span>Time</span>
+          <select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
+        </label>
+      </div>
+      <label><span>Notes</span><textarea name="msg" rows="3" placeholder="Colours, inspiration, occasion…"></textarea></label>
+      <button class="btn full" type="submit">Request booking</button>
+    </form>
+  </div>
 </section>
 </main>
 
 <footer class="footer">
-  <a href="#top" class="logo">Lumière<span>nails</span></a>
-  <p>© 2026 Lumière Nails — demo website for presentation purposes.</p>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="brand-name">Lumière</span>
+      <p>Hand-painted nail art, made with love in Mumbai.</p>
+      <form class="newsletter" id="newsletter">
+        <input type="email" placeholder="Your email" required aria-label="Email">
+        <button type="submit" aria-label="Subscribe">→</button>
+      </form>
+      <small>Join for new drops &amp; 10% off your first order.</small>
+    </div>
+    <div class="footer-col"><h5>Shop</h5><a href="#shop">All sets</a><a href="#styles">By style</a><a href="#bridal">Bridal</a><a href="#shop">Gift cards</a></div>
+    <div class="footer-col"><h5>Studio</h5><a href="#services">Services</a><a href="#story">Our story</a><a href="#contact">Book</a><a href="#contact">Contact</a></div>
+    <div class="footer-col"><h5>Help</h5><a href="#">Sizing guide</a><a href="#">Application</a><a href="#">Shipping</a><a href="#">Returns</a></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Lumière Nail Atelier</p>
+    <p>Demo website · sample content · photography via Pexels</p>
+  </div>
 </footer>
 
-<!-- PRODUCT MODAL -->
-<div class="overlay" id="overlay"></div>
-<div class="modal" id="modal" role="dialog" aria-modal="true" hidden>
-  <button class="close" id="modalClose" aria-label="Close">×</button>
-  <div class="modal-art" id="mArt"></div>
-  <div class="modal-info">
-    <p class="eyebrow" id="mStyle"></p>
-    <h3 id="mName"></h3>
-    <div class="price-row"><b id="mPrice"></b><span id="mRate"></span></div>
-    <p id="mDesc" class="desc"></p>
-    <div class="opt"><span>Length</span><div class="pills" id="mLen"></div></div>
-    <div class="opt"><span>Size kit</span><div class="pills" id="mSize"></div></div>
-    <button class="btn full" id="mAdd">Add to cart</button>
-    <p class="fine">Includes 24 nails, glue, adhesive tabs, file &amp; prep pad.</p>
+<!-- Floating WhatsApp -->
+<a class="wa" href="https://wa.me/919800000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.1l-1 1.3c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5l-.6-.4z"/></svg>
+</a>
+
+<!-- Quick view -->
+<div class="scrim" id="scrim"></div>
+<div class="qv" id="qv" role="dialog" aria-modal="true" aria-labelledby="qvName">
+  <button class="x" id="qvClose" aria-label="Close">
+    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.4"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <figure class="qv-img"><img id="qvImg" alt=""></figure>
+  <div class="qv-body">
+    <p class="kicker" id="qvStyle"></p>
+    <h3 id="qvName"></h3>
+    <div class="qv-price"><span id="qvPrice"></span><span class="rating" id="qvRate"></span></div>
+    <p class="muted" id="qvDesc"></p>
+    <div class="opt"><span>Shape</span><div class="pills" id="qvShape"></div></div>
+    <div class="opt"><span>Length</span><div class="pills" id="qvLen"></div></div>
+    <div class="qv-buy">
+      <div class="stepper"><button id="qMinus" aria-label="Decrease">−</button><span id="qNum">1</span><button id="qPlus" aria-label="Increase">+</button></div>
+      <button class="btn grow" id="qvAdd">Add to bag</button>
+    </div>
+    <ul class="qv-notes">
+      <li>24 nails in 12 sizes · glue, tabs, file &amp; prep pad</li>
+      <li>Ships in 2–3 days · Cash on delivery available</li>
+    </ul>
   </div>
 </div>
 
-<!-- CART -->
-<aside class="drawer" id="drawer" aria-label="Cart">
-  <div class="drawer-head"><h3>Your cart</h3><button class="close" id="drawerClose" aria-label="Close">×</button></div>
-  <div class="cart-items" id="cartItems"></div>
-  <div class="drawer-foot">
-    <div class="total"><span>Total</span><b id="cartTotal">$0</b></div>
-    <button class="btn full" id="checkout">Checkout (demo)</button>
-    <p class="fine">Free shipping on orders over $60.</p>
+<!-- Bag -->
+<aside class="bag" id="bag" aria-label="Shopping bag">
+  <div class="bag-head">
+    <h3>Your bag <small id="bagCount"></small></h3>
+    <button class="x static" id="bagClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.4"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="ship">
+    <p id="shipMsg"></p>
+    <div class="bar"><i id="shipBar"></i></div>
+  </div>
+  <div class="bag-items" id="bagItems"></div>
+  <div class="bag-foot">
+    <div class="subtotal"><span>Subtotal</span><b id="bagTotal">₹0</b></div>
+    <p class="fine">Taxes included. Shipping calculated at checkout.</p>
+    <button class="btn full" id="checkout">Checkout</button>
   </div>
 </aside>
 
-<div class="toast" id="toast"></div>
+<div class="toast" id="toast" role="status"></div>
 <script src="app.js"></script>
 </body>
 </html>
